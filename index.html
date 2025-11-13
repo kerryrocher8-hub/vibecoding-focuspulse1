@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FocusPulse – AI Focus App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body class="dark">
+  <div class="app-shell">
+
+    <!-- TOP HEADER -->
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-logo">FP</div>
+        <div>
+          <h1>FocusPulse</h1>
+          <p>AI-powered mood & focus web app</p>
+        </div>
+      </div>
+
+      <div class="theme-toggle">
+        <button id="lightThemeBtn">☀️ Light</button>
+        <button id="darkThemeBtn">🌙 Dark</button>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <h2>Welcome, Kerry 👋</h2>
+      <p>Start a focus session, select your mood, and let AI keep you motivated.</p>
+    </section>
+
+    <!-- MAIN CARDS GRID -->
+    <main class="cards-grid">
+
+      <!-- TIMER CARD -->
+      <section class="card">
+        <div class="card-header">
+          <h3>🎯 Focus Timer</h3>
+          <span class="chip">Session Control</span>
+        </div>
+
+        <p class="card-sub">
+          Set your focus duration, then let the timer keep you on track.
+        </p>
+
+        <div class="button-row">
+          <button id="setTimeBtn">Set Time</button>
+          <button id="startBtn">Start</button>
+          <button id="pauseBtn">Pause</button>
+          <button id="resumeBtn">Resume</button>
+          <button id="resetBtn">Reset</button>
+        </div>
+
+        <div class="timer-visual">
+          <div id="timerDisplay">00:00</div>
+        </div>
+
+        <div class="progress-bar">
+          <div id="progressFill"></div>
+        </div>
+      </section>
+
+      <!-- MOOD PLAN CARD -->
+      <section class="card">
+        <div class="card-header">
+          <h3>💫 Mood Focus Plan</h3>
+          <span class="chip chip-soft">Personalized</span>
+        </div>
+
+        <p class="card-sub">
+          Choose how you feel and get a custom focus plan for this session.
+        </p>
+
+        <label for="moodSelect" class="field-label">Your current mood:</label>
+        <select id="moodSelect">
+          <option value="">-- Select your mood --</option>
+          <option value="Calm">😌 Calm</option>
+          <option value="Motivated">🔥 Motivated</option>
+          <option value="Tired">😴 Tired</option>
+          <option value="Stressed">😫 Stressed</option>
+          <option value="Happy">😊 Happy</option>
+          <option value="Sad">😢 Sad</option>
+          <option value="Creative">🎨 Creative</option>
+        </select>
+
+        <button id="generatePlanBtn">Generate Focus Plan</button>
+        <p id="moodResult" class="card-output"></p>
+      </section>
+
+      <!-- AI MOTIVATION CARD -->
+      <section class="card">
+        <div class="card-header">
+          <h3>🤖 AI Motivation</h3>
+          <span class="chip chip-soft">Support</span>
+        </div>
+
+        <p class="card-sub">
+          Tap for a quick mental boost when your energy drops.
+        </p>
+
+        <button id="motivateBtn">✨ Inspire Me</button>
+        <p id="motivationResult" class="card-output"></p>
+      </section>
+
+      <!-- STATS CARD -->
+      <section class="card">
+        <div class="card-header">
+          <h3>📊 Session Stats</h3>
+        </div>
+
+        <p>Total sessions completed: <span id="sessionCount">0</span></p>
+        <p>Last selected mood: <span id="lastMoodLabel">None yet</span></p>
+      </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="app-footer">
+      <p>© 2025 FocusPulse · Built by Kerry Rocher using Vibecoding</p>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
